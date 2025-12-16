@@ -1,0 +1,663 @@
+/*=======================
+	Grid CSS Start
+=========================*/
+
+.draggable-grid-area {
+	margin:0 auto;
+	border:1px solid #ddd;
+	max-width: 1600px;
+	width:100%;
+}
+
+/* clear fix */
+.draggable-grid-area:after {
+	content: '';
+	display: block;
+	clear: both;
+}
+
+/* ---- .grid-item ---- */
+
+.single-grid-item {
+	float:left;
+	height: auto;
+	padding:10px;
+}
+
+.grid-services-area .single-grid-item{
+	width: 25%;
+}
+
+.grid-timeline-area .single-grid-item{
+	width: 33.333%;
+}
+
+.grid-images-gallery .single-grid-item{
+	width:33.333%
+}
+
+.grid-team-member .single-grid-item{
+	width:25%;
+}
+
+.grid-flipbox-area .single-grid-item{
+	width:33.333%;
+}
+
+.grid-pricing-table .single-grid-item{
+	width:33.333%;
+}
+
+.single-grid-item-area{
+	margin:0 auto;
+	width:100%;
+	max-width:300px;
+	height:100%;
+	display:block;
+	background: #FFF;
+	color: #353535;
+	font-size:20px;
+	-webkit-box-shadow: 0px 0px 7px rgba(0, 0, 0, 0.20);
+	-moz-box-shadow: 0px 0px 7px rgba(0, 0, 0, 0.20);
+	box-shadow: 0px 0px 7px rgba(0, 0, 0, 0.20);
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+}
+
+.single-grid-item-area.active, .single-grid-item-area:hover{
+	background:#F2784B;
+	color:#fff;
+	cursor: move;
+}
+
+
+
+
+/*=======================
+	Services CSS Start
+=========================*/
+
+.grid-services-area .single-grid-item-area{
+	padding: 25px;
+}
+
+.grid-services-area .single-grid-item-area i {
+	font-size: 45px;
+	color:#F2784B;
+	text-align:center;
+	display:block;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+}
+
+.grid-services-area .single-grid-item-area h2 {
+	margin:0px;
+	padding:0px;
+	font-size: 18px;
+	text-align:center;
+	margin: 15px 0;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+	text-transform: capitalize;
+	font-weight: 700;
+}
+
+.grid-services-area .single-grid-item-area p {
+	font-size: 14px;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+	text-align: justify;
+}
+
+.grid-services-area .single-grid-item-area.active i, .grid-services-area .single-grid-item-area:hover i{
+	color:#fff;
+}
+
+
+
+
+
+
+
+/*=======================
+	Timeline CSS Start
+=========================*/
+
+.grid-timeline-area .single-grid-item-area{
+	padding: 25px;
+	max-width:800px;
+}
+
+.grid-timeline-area .single-grid-item-area h2 {
+	margin:0px;
+	padding:0px;
+	font-size: 18px;
+	text-align:left;
+	margin: 15px 0;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+	text-transform: capitalize;
+	font-weight: 700;
+	position:relative;
+}
+
+.grid-timeline-area .single-grid-item-area h2:after {
+    content:"";
+    position: absolute;
+    bottom: -8px;
+    left: 2px;
+    right: 0;
+    height: 0;
+    border-top: 3px solid #F2784B;
+	width:100px;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+}
+
+.grid-timeline-area .single-grid-item-area:hover h2:after,
+.grid-timeline-area .single-grid-item-area.active h2:after {
+	border-top: 3px solid #fff;
+}
+
+.grid-timeline-area .single-grid-item-area p {
+	font-size: 14px;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+	text-align: justify;
+}
+
+.grid-timeline-area .single-grid-item-area .item-datetime{
+	float:left;
+	font-size:12px;
+	width:100%;
+	display:block;
+	padding:0px 0px 5px 0px;
+}
+
+.grid-timeline-area .single-grid-item-area .item-datetime i{
+	color:#F2784B;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+}
+
+.grid-timeline-area .single-grid-item-area:hover .item-datetime i,
+.grid-timeline-area .single-grid-item-area.active .item-datetime i{
+	color:#fff;
+}
+
+
+
+
+
+
+/*=======================
+	Team Member CSS Start
+=========================*/
+
+.grid-team-member .single-grid-item-area{
+	padding:10px;
+}
+
+.grid-team-member .member-image{
+	position:relative;
+}
+
+.grid-team-member .member-image img{
+	width:100%;
+	height:auto;
+	display:block;
+}
+
+.grid-team-member .member-details{
+	position:relative;
+	width:100%;
+	height:auto;
+	background:#333333;
+	text-align:center;
+	display:block;
+}
+
+.grid-team-member .member-name{
+	font-size:18px;
+	color:#F2784B;
+	font-weight:500;
+	text-transform:uppercase;
+	padding:10px 5px 2px 5px;
+}
+
+.grid-team-member .member-designation{
+	font-size:12px;
+	color:#ddd;
+	text-transform:capitalize;
+	font-weight:400;
+	padding:0px 5px 15px 5px;
+}
+
+/* Member Social Profile CSS */
+
+.grid-team-member .member-social-profile {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	background:rgba(0,0,0,0.4);
+	overflow: hidden;
+	width: 100%;
+	height: 0;
+	transition: .5s ease;
+}
+
+.grid-team-member .single-grid-item-area:hover .member-social-profile {
+	height: 40px;
+}
+
+.grid-team-member .member-social-area{
+	margin:0px auto;
+	width:140px;
+}
+
+.grid-team-member .member-social-profile span{
+	float:left;
+	width:30px;
+	height:30px;
+}
+
+.grid-team-member .member-social-profile span a{
+	float:left;
+	color:#fff;
+	font-size:20px;
+	text-align:center;
+	line-height:20px;
+	display:block;
+	padding:5px;
+}
+
+
+
+
+
+/*=======================
+	Gallery CSS Start
+=========================*/
+
+.grid-images-gallery .single-grid-item-area{
+	position:relative;
+	padding: 15px;
+}
+
+.grid-images-gallery .single-grid-item-area .gallery-overly{
+	position:absolute;
+	top:0;
+	left:0;
+	right:0;
+	bottom:0;
+	width:100%;
+	height:100%;
+	background:rgba(0,0,0, 0.5);
+	opacity:0;
+}
+
+.grid-images-gallery .single-grid-item-area:hover .gallery-overly{
+	opacity:1;
+}
+
+.grid-images-gallery .single-grid-item-area:before,
+.grid-images-gallery .single-grid-item-area:after {
+	position: absolute;
+	top: 15px;
+	right: 15px;
+	bottom: 15px;
+	left: 15px;
+	content: '';
+	opacity: 0;
+	-webkit-transition: opacity 0.6s, -webkit-transform 0.6s;
+	transition: opacity 0.6s, -webkit-transform 0.6s, -moz-transform 0.6s, -o-transform 0.6s, transform 0.6s;
+}
+
+.grid-images-gallery .single-grid-item-area:before {
+	border-top: 3px solid #fff;
+	border-bottom: 3px solid #fff;
+	-webkit-transform: scale(0, 1);
+	transform: scale(0, 1);
+}
+
+.grid-images-gallery .single-grid-item-area:after {
+	border-right: 3px solid #fff;
+	border-left: 3px solid #fff;
+	-webkit-transform: scale(1, 0);
+	transform: scale(1, 0);
+}
+
+.grid-images-gallery .single-grid-item-area:hover:before,
+.grid-images-gallery .single-grid-item-area.hover:before,
+.grid-images-gallery .single-grid-item-area:hover:after,
+.grid-images-gallery .single-grid-item-area.hover:after {
+	opacity: 1.0;
+	-webkit-transform: scale(1);
+	transform: scale(1);
+}
+
+.grid-images-gallery .single-grid-item-area img {
+	width:100%;
+	height:auto;
+	display:block;
+}
+
+.grid-images-gallery .single-grid-item-area .image-details {
+	position: absolute;
+	left:50%;
+	top:50%;
+	padding:30px;
+	display:block;
+	width:100%;
+	-webkit-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+	-webkit-transition: all 0.6s;
+	transition: all 0.6s;
+}
+
+.grid-images-gallery .single-grid-item-area:hover .image-details {
+	opacity: 1;
+}
+
+.grid-images-gallery .single-grid-item-area .image-title{
+	float:left;
+	width:100%;
+	display:block;
+	font-weight:500;
+	font-size:18px;
+	color:#F2784B;
+	padding:8px 5px;
+	text-align:center;
+	text-transform: uppercase;
+	font-style:italic;
+}
+
+.grid-images-gallery .single-grid-item-area .image-description{
+	float:left;
+	font-size:14px;
+	text-align:justify;
+}
+
+
+
+
+
+
+/*=======================
+	Flipbox CSS Start
+=========================*/
+
+.grid-flipbox-area .single-grid-item-area {
+	margin: 0 auto;
+	height: 435px;
+	padding:0px;
+	position:relative;
+}
+
+.grid-flipbox-area .single-grid-item-area .grid-front-side,
+.grid-flipbox-area .single-grid-item-area .grid-back-side {
+	position: absolute;
+	left:0;
+	right:0;
+	-webkit-backface-visibility: hidden;
+	backface-visibility: hidden;
+	-webkit-transition: -webkit-transform 0.5s;
+	transition: -webkit-transform 0.5s;
+	transition: transform 0.5s;
+	transition: transform 0.5s, -webkit-transform 0.5s;
+	width: 100%;
+	height: 100%;
+	background:#ccc;
+	border-radius: 0px;
+	margin:0px;
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-wrap: wrap;
+	flex-wrap: wrap;
+	text-align: center;
+	-webkit-box-pack: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	-webkit-box-align: baseline;
+	-ms-flex-align: baseline;
+	align-items: baseline;
+	overflow:hidden;
+}
+
+.grid-flipbox-area .single-grid-item-area .grid-front-side {
+	-webkit-transform: rotateY(0deg);
+	transform: rotateY(0deg);
+	background: #fff;
+	padding: 10px;
+}
+
+.grid-flipbox-area .single-grid-item-area .grid-back-side {
+	-webkit-transform: rotateY(180deg);
+	transform: rotateY(180deg);
+	background: #F2784B;
+	padding: 25px;
+	color:#fff;
+}
+
+.grid-flipbox-area .single-grid-item-area img {
+	height: auto;
+	width: 100%;
+	-ms-flex-item-align: center;
+	align-self: center;
+}
+
+.grid-flipbox-area .single-grid-item-area i {
+	float:left;
+	width:100%;
+	font-size: 45px;
+	text-align:center;
+	display:block;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+}
+
+.grid-flipbox-area .single-grid-item-area h2 {
+	float:left;
+	width:100%;
+	margin:0px;
+	padding:0px;
+	font-size: 18px;
+	text-align:center;
+	margin: 15px 0;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+	text-transform: capitalize;
+	font-weight: 700;
+}
+
+.grid-flipbox-area .single-grid-item-area p {
+	font-size: 14px;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+	text-align: justify;
+}
+
+.grid-flipbox-area .single-grid-item-area:hover .grid-front-side {
+	-webkit-transform: rotateY(-180deg);
+	transform: rotateY(-180deg);
+}
+
+.grid-flipbox-area .single-grid-item-area:hover .grid-back-side {
+	-webkit-transform: rotateY(0deg);
+	transform: rotateY(0deg);
+}
+
+.grid-flipbox-area .single-grid-item-area.active,
+.grid-flipbox-area .single-grid-item-area:hover{
+	background:transparent;
+}
+
+
+
+
+
+
+
+/*=======================
+	Pricing Table CSS Start
+=========================*/
+
+.grid-pricing-table .single-grid-item-area{
+	padding: 20px;
+}
+
+.grid-pricing-table .pricing-table {
+    list-style-type: none;
+    border: 1px solid #eee;
+    margin: 0;
+    padding: 0;
+    -webkit-transition: 0.3s;
+    transition: 0.3s;
+}
+
+.grid-pricing-table .pricing-table:hover {
+    box-shadow: 0 8px 12px 0 rgba(0,0,0,0.2)
+}
+
+.grid-pricing-table .pricing-table li {
+    border-bottom: 1px solid #eee;
+    padding: 15px;
+    text-align: center;
+	font-size:16px;
+	color:#333;
+}
+
+.grid-pricing-table li.pricing-table-header {
+    background: #333;
+    color: #fff;
+    font-size: 25px;
+}
+
+.grid-pricing-table .pricing-table-price, 
+.grid-pricing-table .pricing-table-button {
+    background: #eee;
+    font-size: 20px;
+}
+
+.grid-pricing-table .pricing-table-button a{
+    background: #333;
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.grid-pricing-table .single-grid-item-area:hover .pricing-table-header, 
+.grid-pricing-table .single-grid-item-area:hover .pricing-table-button a, 
+.grid-pricing-table .single-grid-item-area.active .pricing-table-header, 
+.grid-pricing-table .single-grid-item-area.active .pricing-table-button a {
+	background: #F2784B;
+}
+
+.grid-pricing-table .single-grid-item-area.active,
+.grid-pricing-table .single-grid-item-area:hover{
+	background:transparent;
+}
+
+
+
+
+
+
+
+/*=======================
+	Dragging CSS Start
+=========================*/
+
+.single-grid-item-area.is-dragging,
+.single-grid-item-area.is-positioning-post-drag {
+	background: #C90;
+	z-index: 2;
+}
+
+.packery-drop-placeholder {
+	outline: 3px dashed rgb(0, 0, 0, 0.5);
+	outline-offset: -16px;
+	-webkit-transition: -webkit-transform 0.2s;
+	transition: transform 0.2s;
+}
+
+
+
+@media only screen and (min-width: 1200px) {
+	.grid-services-area .single-grid-item{
+		width: 25%;
+	}
+	.grid-timeline-area .single-grid-item{
+		width: 50%;
+	}
+	.grid-images-gallery .single-grid-item{
+		width:25%
+	}
+	.grid-team-member .single-grid-item{
+		width:25%;
+	}
+	.grid-flipbox-area .single-grid-item{
+		width:25%;
+	}
+	.grid-pricing-table .single-grid-item{
+		width:25%;
+	}
+}
+
+@media only screen and (max-width: 800px) {
+	.grid-services-area .single-grid-item{
+		width: 50%;
+	}
+	.grid-timeline-area .single-grid-item{
+		width: 50%;
+	}
+	.grid-images-gallery .single-grid-item{
+		width:50%
+	}
+	.grid-team-member .single-grid-item{
+		width:50%;
+	}
+	.grid-flipbox-area .single-grid-item{
+		width:50%;
+	}
+	.grid-pricing-table .single-grid-item{
+		width:50%;
+	}
+}
+
+@media only screen and (max-width: 500px) {
+	.grid-services-area .single-grid-item{
+		width: 100%;
+	}
+	.grid-timeline-area .single-grid-item{
+		width: 100%;
+	}
+	.grid-images-gallery .single-grid-item{
+		width:100%
+	}
+	.grid-team-member .single-grid-item{
+		width:100%;
+	}
+	.grid-flipbox-area .single-grid-item{
+		width:100%;
+	}
+	.grid-pricing-table .single-grid-item{
+		width:100%;
+	}
+}

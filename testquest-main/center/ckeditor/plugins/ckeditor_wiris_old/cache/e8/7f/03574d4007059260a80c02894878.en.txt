@@ -1,0 +1,1 @@
+{"result":{"text":"left curly bracket z"},"status":"ok"}

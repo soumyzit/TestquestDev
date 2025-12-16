@@ -1,0 +1,1 @@
+{"result":{"text":"square root of 45 plus 45 end root plus square root of 20"},"status":"ok"}

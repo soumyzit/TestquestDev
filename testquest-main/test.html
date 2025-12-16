@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>A Simple Page with CKEditor 4</title>
+    <!-- Make sure the path to CKEditor is correct. -->
+    <!-- <script src="admin/ckeditor/ckeditor.js"></script> -->
+    <script src="https://cdn.ckeditor.com/4.22.1/standard/ckeditor.js"></script>
+    <script src="https://www.wiris.net/demo/plugins/app/WIRISplugins.js?viewer=image"></script>
+  </head>
+  <body>
+    <form>
+      <textarea name="editor" id="editor" rows="10" cols="80">
+                This is my textarea to be replaced with CKEditor 4.
+            </textarea
+      >
+      <script>
+        // Replace the <textarea id="editor1"> with a CKEditor 4
+        // instance, using default configuration.
+        // CKEDITOR.replace( 'editor1', );
+      
+        // Add Wiris plugin externally via CDN
+        CKEDITOR.plugins.addExternal('ckeditor_wiris', 'https://www.wiris.net/demo/plugins/ckeditor/', 'plugin.js');
+        CKEDITOR.replace('editor', {
+            extraPlugins: 'ckeditor_wiris', // Enable the Wiris plugin
+            allowedContent: true, // Allow MathML content
+            // toolbar: [
+            //     { name: 'wiris', items: ['ckeditor_wiris_formulaEditor', 'ckeditor_wiris_formulaEditorChemistry'] },
+            //     { name: 'basicstyles', items: ['Bold', 'Italic'] } // Example: add other tools
+            // ],
+            height: 320
+        });
+    
+      </script>
+    </form>
+  </body>
+</html>

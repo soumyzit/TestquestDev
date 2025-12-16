@@ -1,0 +1,1 @@
+{"result":{"text":"begin inline style sum from 2 to 4 of equals 50 end style"},"status":"ok"}

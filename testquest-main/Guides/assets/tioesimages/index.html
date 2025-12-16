@@ -1,0 +1,951 @@
+<!doctype html>  
+<!--[if IE 6 ]><html lang="en-us" class="ie6"> <![endif]-->
+<!--[if IE 7 ]><html lang="en-us" class="ie7"> <![endif]-->
+<!--[if IE 8 ]><html lang="en-us" class="ie8"> <![endif]-->
+<!--[if (gt IE 7)|!(IE)]><!-->
+<html lang="en-us"><!--<![endif]-->
+<head>
+	<meta charset="utf-8">
+
+	<title>Ti OES Guide</title>
+	
+	<meta name="description" content="">
+	<meta name="author" content="LexusThemes">
+	<meta name="generator" content="Documenter v2.x http://rxa.li/documenter">
+		
+	<link rel="stylesheet" href="assets/css/documenter_style.css" media="all">
+	<link rel="stylesheet" href="assets/js/google-code-prettify/prettify.css" media="screen">
+	<link rel="stylesheet" href="assets/css/bootstrap.css" media="all">
+	<link rel="stylesheet" href="assets/css/metisMenu.css" media="all">
+
+	<script src="assets/js/google-code-prettify/prettify.js"></script>
+	
+	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+
+	<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+	
+	<script src="assets/js/jquery.scrollTo.js"></script>
+	<script src="assets/js/jquery.easing.js"></script>
+	
+	<script>document.createElement('section');var duration='500',easing='swing';</script>
+	<script src="assets/js/script.js"></script>
+	<script src="assets/js/bootstrap.min.js"></script>
+	<script src="assets/js/metisMenu.js"></script>
+
+	<script>
+    $(function () {
+
+        $('#menu').metisMenu();
+
+    });
+</script>
+</head>
+<body class="documenter-project-lexus-nomi-guide">
+
+<div id="documenter_body">
+	<div id="documenter_sidebar">
+	<div id="documenter_topbar"><a href="#getting-started" id="documenter_logo"><img alt="" src="logo.png"/></a></div>
+	<ul id="menu">
+		<li class="active"> <a href="#getting-started">Getting Started</a>
+		<li class=""> <a href="#download">Quickstart Installation<span class="glyphicon arrow"></span></a>
+			<ul class="collapse" style="height: auto;">
+                <li><a href="#download-package">Download package</a></li>
+                <li><a href="#quickstart-installation">Installation</a></li>
+              
+            </ul>
+		</li>
+
+		<li class="">
+		<a href="#admin-moudle">Admin Module<span class="glyphicon arrow"></span></a>
+			<ul class="collapse" style="height: auto;">
+				<li><a href="#admin-moudle-dash-board">Dash Board</a></li>
+				<li><a href="#admin-moudle-category">Category</a></li>
+				<li><a href="#admin-moudle-sub-category">Sub-Category</a></li>
+				<li><a href="#admin-moudle-subject">Subject</a></li>
+				<li><a href="#admin-moudle-main_exam">Main Exam</a></li>
+				<li><a href="#admin-moudle-view-result">View Result</a></li>
+				<li><a href="#admin-moudle-exam-packages">Exam Packages</a></li>
+				<li><a href="#admin-moudle-center">Center</a> </li>
+				<li><a href="#admin-moudle-student">Student</a></li>
+				<li><a href="#admin-moudle-notice">Notice</a></li>
+				<li><a href="#admin-moudle-wallet-refill"> Wallet Refill <sup style="color:red;font-weight:bold">NEW!</sup></a></li>
+				<li><a href="#admin-moudle-wallet-deposit-history">Wallet Deposit History <sup style="color:red;font-weight:bold">NEW!</sup></a></li>
+				<li><a href="#admin-moudle-settings">Settings</a></li>
+
+			   <!-- <li><a href="#admin-moudle-export">Export</a></li>				
+				<li><a href="#admin-moudle-import">Import</a></li> -->
+            </ul>
+		</li>
+		<li class="">
+			<a href="#center-moudle">Center Module<span class="glyphicon arrow"></span></a>
+			<ul class="collapse" style="height: auto;">
+				<li><a href="#center-moudle-front-end-registration">Center Front End Registration</a></li>
+				<li><a href="#center-moudle-dash-board">Dash Board</a></li>
+				<li><a href="#center-moudle-category">Category</a></li>
+				<li><a href="#center-moudle-subject">Subject</a></li>
+				<li><a href="#center-moudle-sub-category">Sub-Category</a></li>
+				<li><a href="#center-moudle-practice-exam">Practice Exam</a></li>
+				<li><a href="#center-moudle-student">Student</a></li>
+				<li><a href="#center-moudle-view-result">View Main Result</a></li>
+				<li><a href="#center-moudle-setting">Setting</a></li>
+				<li><a href="#center-moudle-wallet-refill">Wallet Refill</a></li>
+				<li><a href="#center-moudle-notice">Notice</a></li>
+			</ul>
+		</li>
+		<li class="">
+			<a href="#student-moudle">Student Module<span class="glyphicon arrow"></span></a>
+			<ul class="collapse" style="height: auto;">
+				<li><a href="#student-moudle-front-end-registration">Student Front End Registration</a></li>			
+				<li><a href="#student-moudle-dash-board">Dash Board</a></li>
+				<li><a href="#student-moudle-exam-packages">Exam Packages</a></li>
+				<li><a href="#student-moudle-main-exam">Main Exam</a></li>
+				<li><a href="#student-moudle-main-exam-result">Main Exam Result</a></li>
+				<li><a href="#student-moudle-practice-test">Practice Test</a></li>
+				<li><a href="#student-moudle-practice-test-history">Practice Test History</a></li>
+				<li><a href="#student-moudle-wallet-refill">Wallet Refill</a></li>
+				<li><a href="#student-moudle-settings">Settings</a></li>
+				<li><a href="#student-moudle-notice">Notice</a></li>
+				<li><a href="#student-moudle-contact-us">Contact Us</a></li>
+
+			</ul>
+		</li>		
+		<li class=""><a href="#get-support">Getting Support</a></li>
+	</ul>
+		
+	</div>
+<div id="documenter_content">
+	<div id="documenter_topbar">
+		<div class="page-heading"><h1>Ti Online Examination System<sup>PRO</sup></h1></div>
+
+		<div id="documenter_buttons">
+			<a href="http://onlineexam.website" title="more info" class="btn btn-outline">Live Demo</a>
+	</div>
+		
+	</div>
+	
+	<div class="documenter_wrapper ">
+	<section id="getting-started">
+	
+	<div class="page-header"><h2>Getting Started</h2><hr class="notop"></div>
+	
+	<p>Firstly, we would like to thank you for purchasing TI Online Examination System. We have outlined all required information, and provided you with all the details you need to use this script. </p>
+
+	<p>If you are unable to find your answer here in our documentation, feel free to ask for help from our support team, all you have to do is drop us a mail at <a href="mailto:info@textusintentio.com" title="support system">info@textusintentio.com</a>.</p>	
+			
+	<h4>TI Online Examination System Script Overview</h4>
+
+	<p>Online examination system developed in PHP and MySQLi, is a responsive, easy to use, full-featured and flexible web based application to conduct examination online. This application has been developed keeping in mind, an institute which has various branches/franchisee and students in each of them.</p>
+
+	<p>This Web based online examination system provides facility to conduct online examination worldwide. This application saves time as it allows number of students to give the online exam at a time and displays the results as the test gets over, so no need to wait for the result. It is automatically generated by the online examination system server. Administrator has a privilege to create, modify and delete the test papers and its particular questions. Students registered by admin/centre, can login and give the test with his/her specific id, and can see the results as well.</p>
+
+	<p>The examination System provides complete functionality of evaluating and assessing student's performance skills. Using different features of the Examination System, an administrator can set an exam name, select an examination date, and assign questions for examination.</p>
+	<p>The examinations will form the backbone of the automated process and will play an important role in random generation of unique sets of question papers. The more the number of questions the better randomization is achieved.</p>
+	
+	
+	<p>A few new features introduced in this version of TI Online Examination System script are mentioned below:</p>
+	
+	<ul>
+		<li>Wallet</li>
+		<li>Payment Gateway</li>
+		<li>Social Icons</li>
+		<li>Multi-currency</li>
+		<li>Multi-language</li>		
+		<li>More Questions types supported – Audio, Video, Fill in the Blanks, Comprehensive Questions</li>
+		<li>Introduced ‘Back’ button for easy navigation in the panel.</li>
+		<li>Front-end  Registration for Students and Centers with email verification</li>
+	</ul>
+	
+	
+	</section>
+	
+	<section id="download">
+	<div class="page-header"><h2>Download and Installation</h2><hr class="notop"></div>
+	<p>The instruction is to help you with installation of the TI Online Examination System.</p>
+	
+	<h3 id="download-package">Download package</h3>
+	
+	<p>To download <strong>Ti Online Examination System,</strong> please check it out at: </p>
+	
+	<p>Once the download is complete, unzip the file and you would see the following folders:</p>
+	
+	<ul>
+		<li><b>Guides</b> - our detail documentation for the theme</li>
+		<li><b>Database</b> - data base sample file for quickstart installation</li>
+		<li><b>Script</b> - contains code for manual installation</li>
+		
+	</ul>
+	
+	<h3 id="system-requirement">System Requirements</h3>
+	
+	<p>OES script requires certain technical requirements to be met for the script to operate properly. First, a web server must be created to make the Examination system publicly available on the web. Domain names and hosting services can easily be purchased for an affordable price. </p>
+
+	<p>When selecting a hosting service, you should check to see that these server requirements are provided and installed on their web servers:</p>
+
+	<ul>
+		<li>Web Server (Apache suggested)</li>
+		<li>PHP (at least 5.3)</li>
+		<li>Curl enabled</li>
+		<li>Mcrypt enabled</li>
+		<li>SMTP enabled</li>
+		<li>Database (MySQLi)</li>
+		
+	</ul>
+	
+	<h3 id="quickstart-installation">Installation</h3>
+	
+	<p>The Download Package includes the source code to run the script and database folder contain sample database file. After installing the script, you will have a site that is exactly the same as our demo site.</p>
+		
+	<p>Installing in Localhost or installing on your hosting is almost the same. Here is the quick guide to install script in localhost/hosting.</p>
+	
+	<ul>
+		<li><b>Step 1 - </b>Create a folder in <strong>htdocs</strong> folder for Xampp, <strong>www</strong> folder for Wamp</li>
+		<li><b>Step 2 - </b>Unpack the <strong>Download</strong> package then copy all the files and folders of script folder to the new created folder.</li>
+		<li><b>Step 3 - </b><strong>Create database:</strong> You can create a database in your hosting provider's control panel, for example cPanel. It may also be possible to do so in phpMyAdmin. Remember to take note of the details that you use as you'll need them for the next step.</li>
+		<li><b>Step 4 - </b><strong>Installing DataBase:</strong> Select the database that you have created in step 3 above. There are two ways to install the sample data base file: <br/><strong>1.</strong> Select the import tab, click on browse and select the sample database file from the database folder and click on Go.<br><strong>2.</strong> Open the Sample database file in a text editor. Select all the content and copy. Select the SQL tab and paste the contents in the window, click on Go.</li>
+
+		<li><b>Step 5 - </b><strong>Establishing DataBase Connection:</strong> Edit the mysql_connection.php file in a text editor. Edit the following four values<br>
+
+		$SERVER_SERVER = "your host name";<br>
+		$SERVER_USER = "your database username";<br>
+		$SERVER_PASSWORD = "your database password";<br>
+		$DATABASE_NAME = "your database name";<br>		
+		and save the file.<br><br>
+		
+		<img src="assets/tioesimages/ti-databseconnection.jpg" alt="">
+		</li>
+	</ul>		
+	</section>
+	
+	<section id="admin-moudle">	
+	
+	<div class="page-header"><h2>Modules Names</h2><hr class="notop"></div>
+
+	<p>This script supports three modules namely- Admin, Center, Student. Each of them are explained in detail below.</p>
+
+	<!-- Admin Moudle Statr -->
+	
+	<h3 id="supported-themes">Admin Module</h3>
+
+	<p id="admin-moudle-dash-board">Figure below shows how the admin dashboard looks like. It has shortcuts to various features of online examination system. </p>
+
+	<p><img src="assets/tioesimages/Admin-Dashboard.png" alt=""></p>
+
+
+	<h3 id="admin-moudle-admin-panel-header">Admin Panel Header</h3>
+	<p><strong>Admin Panel Header:</strong> </p>
+	
+	<ul>
+		<li>This section displays the name of the Organization on the top left bar.</li>
+		<li>Top Right side of the bar displays the panel name in which you are currently logged in. In this Case it is Admin Panel.</li>		
+		<li>Language tab displays the current default language.</li>
+		<li>Currency tab displays the current default currency chosen by admin. This also would be the default currency for Center and student.</li>
+		<li>Account drop down shows the following options –
+			<ul style="margin-left:50px">
+				<li>Profile – Click on this to view, edit, activate, deactivate, delete or add multiple admin users. </li>
+				<li>Change Password – You can use this section in case you wish to change your current password.</li>
+				<li>Logout – Click on it to log out from the panel. </li>			
+			</ul>		
+		</li>			
+	</ul>
+	<p><img src="assets/tioesimages/admin-top-popup.jpg" alt=""></p>
+
+	<h3 id="admin-moudle-category">Category</h3>
+	<p><strong>Category:</strong> This section displays the list of categories, which can be added, edited or deleted from here. Category is used when we create an exam.</p>
+	<img src="assets/tioesimages/admin-category.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/add-category.png" alt=""><br/><br/>	
+
+
+
+	<h3 id="admin-moudle-sub-category">Sub-Category</h3>
+	<p><strong>Sub-Category:</strong> This section displays the list of sub-categories, which can be added, edited or deleted from here. Sub-category is used when we create an exam.</p>
+	<img src="assets/tioesimages/add-subcategory.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/sub-category.png" alt=""><br/><br/>
+	
+
+	<h3 id="admin-moudle-subject">Subject</h3>
+	<p><strong>Subject:</strong> This section displays the list of subjects, which can be activated/deactivated, added, edited or deleted from here.</p>
+	<img src="assets/tioesimages/subject-add.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/subject-listing.png" alt=""><br/><br/>
+	<p>We add questions to each subject from here only. Various supported question types are – Comprehensive/Paragraph Questions, Fill in the Blanks, Multi-answer, Audio, Video and Single answer.
+	<ul>
+		<li>Comprehensive/Paragraph questions can be of Text/audio/video.<br/><br/>
+		<strong>Example for audio/video</strong><br/><br/>
+		<img src="assets/tioesimages/vodeo upload.png" alt=""><br/><br/>		
+		</li>
+		<li>We can have maximum of 10 questions in a Comprehensive/Paragraph type question. Each question can have maximum of 6 options as answers.<br/><br/>
+		<img src="assets/tioesimages/total question.jpg" alt=""><br/><br/>		
+		</li>
+		<li>Now we can add Hint and Explanation to our questions.<br/><br/>
+		<strong>Example: Hint</strong><br/><br/>
+		<img src="assets/tioesimages/hint.jpg" alt=""><br/><br/>
+		<strong>Example: Explanation</strong><br/><br/>
+		<img src="assets/tioesimages/explanation.jpg" alt=""><br/><br/>
+		</li>
+		<li>If you do NOT wish to show hint on questions in your exam, leave it as blank. If there is a hint written on a question, it will be visible to the user while taking up the exam.</li>
+		<li>Explanation if added to a question will be visible after the exam is finished and result is shown (if enabled). If showing the result after finishing the exam is disabled, explanation can be seen in history (Student Panel) and also on mail (if enabled).</li>
+		<li>Each question can be defined by difficulty level – Easy, Medium and Hard.<br/><br/>
+		<img src="assets/tioesimages/dificulty-level.jpg" alt=""><br/><br/>	</li>
+		<li>Now we can also configure the number of options of answers we need – range allowed is 1-6.<br/><br/>
+		<img src="assets/tioesimages/total option.jpg" alt=""><br/><br/></li>
+		<li>We can add questions in 2 languages (Hindi and English).
+		<br/><br/>
+		<img src="assets/tioesimages/question.jpg" alt=""><br/><br/>
+		
+		</li>
+		<li>Set Marks for each question.
+		<br/><br/>
+		<img src="assets/tioesimages/set marks.jpg" alt=""><br/><br/>	
+		</li>
+		<li>View Question: The number beside the arrow mark depicts the no of questions that have been added to that subject. Click on it to view all the questions added in a subject. Also, any added question can be edited from here itself.<br/><br/>
+		<img src="assets/tioesimages/view question.png" alt=""><br/><br/></li>	
+	</ul>
+	</p>
+
+
+	<h3 id="admin-moudle-main_exam">Main Exam</h3>
+	<p><strong>Main Exam:</strong> Main Exam: This section displays the list of exams, which can be activated/deactivated, added, edited or deleted from here. </p>
+	<img src="assets/tioesimages/mainexam list.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/add main exam.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/view main exam.png" alt=""><br/><br/>
+	<p>
+		<ul style="margin-left:50px">
+			<li>Clicking on View Question here, will show all the questions which have been chosen for that exam.</li>
+			<li>Admin will be able to see the questions created by admin as well as by any center. Centers cannot see the questions created by admin or by any other center.</li>
+			<li>Questions will be displayed to student in the serial order which you enter here, but the options will be displayed in random order.</li>
+			<li>While adding an exam you need to select Category and Sub-category.</li>
+			<li>The subjects you choose here will be shown as tabs in exam. For example, if we choose three subjects in an exam namely English, Reasoning and Aptitude. Then when the exam is generated these three subjects will be shown in three tabs with their respective questions.</li>
+			<li>As soon as a subject is selected, you will see a box filled with a few numbers which are separated by comma. These numbers are the question id’s of all the questions which as present in that subject. To know which question corresponds to which id, you can click on ‘View Subject Question’. Please remove the ids of questions which you do not wish to include in the exam. Make sure that the list is NOT ended with a comma.</li>
+			<li>Exam Duration – Specify the exam duration in MINUTES. For example, you wish to have an exam of 1 hour and 30 minutes. Then write 90 in the specified box.</li>
+			<li>Passing percentage – Here you need to specify the passing percentage for your exam. Let’s say, as per your curriculum a student passes an exam if she/he secures minimum of 40% in her/his exam. Then write 40 in the specified box.</li>
+			<li>RE Exam Day – This setting lets you specify the number of days after which an exam can be re-taken. If you need that an exam once given cannot be re-taken then leave it as blank. But if you wish that a student who has taken up an exam and she/he can re-take this exam, then specify the number of days (minimum value 1) after which the exam can be available to re-take.</li>
+			<li>Negative Marking: If you wish to have negative marking on your exam, click on the checkbox. As soon as you click on the checkbox, you’ll see a section ‘Negative Marks’.  Specify the number which should be deducted if an answer is wrong. This value should be an integer. Float/Decimal values are not allowed.</li>
+			<li>Terms and Conditions – Here your terms and conditions can be specified in two languages – English and Hindi.</li>
+			<li>Result on Mail – This setting needs to be tuned ON if you wish to send the exam result on mail of the student.</li>
+			<li>Display Result after the exam – This setting should be turned ON if you wish to show the exam result as soon as the exam is finished.</li>
+		
+			</ul>
+	
+	</p>
+
+
+	<h3 id="admin-moudle-view-result">View Result</h3>
+	<p><ul style="margin-left:50px"><strong>View Result:</strong> This section shows you the result of Main Exam taken by a student (Category-wise). 
+		<li>To view the result of a student we should know her/his category.</li>
+		<li>Select the category from the drop down and click on Search Student.</li>
+		<li>Below you’ll find a list of all students enrolled in that chosen category.</li>
+		<li>Display list has a ‘List of Result’ button beside name of each student.</li>
+		<li>Clicking on this button (List of Result), opens the list of all the Main exams take up by the student; in a new tab. Here, you will see a button named ‘View Result’ and ‘Certificate’ against each exam.</li>
+		<li>Certificate tab will be visible only if the student has passed the exam.</li>
+		<li>Clicking on ‘View Result’ will display the complete result of that student, for that particular exam.</li>
+		<li>A Click on ‘Certificate’, generates the pdf certificate online, which can be saved like any pdf available online.</li>
+		<li><strong>Please Note:</strong> Certificate will always be shown in English Language.</li>
+
+		<b>Please Note:</b> Certificate button will be displayed only when the student has passed the exam.
+	</ul></p>
+	<img src="assets/tioesimages/view-result-search.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/view-result_student-search.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/student_attemp_exam_list.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/student_view_result_.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/student-certificate-admin.jpg" alt=""><br/><br/>	
+
+
+
+	<h3 id="admin-moudle-exam-packages">Exam Packages<sup style="color:red;font-weight:bold">NEW!</sup></h3>
+	<p><strong>Exam Packages:</strong> This section displays the list of existing exam packages, which can be activated/deactivated, added, edited or deleted from here. To add a package, follow the hints below</p>
+	<ul style="margin-left:50px">
+		<li>Choose a category followed by a sub-category, to associate a package with.</li>
+		<li>Enter the Package name in two available languages.</li>
+		<li>Package Start Date: Enter the date from which your package would be available for purchase.</li>
+		<li>Package End Date: Enter the date after which your package would NOT be available for purchase.<br/><br/>
+		<b>Note:</b> The above two dates define the dates between which your package would be available for purchase.</li>
+		<li>Package Validity Days: This number should be an integer. Let’s say you write 50 days, this would mean that your package would be available to the user for 50 days (i.e. 1 month and 20/19 days)</li>
+		<li>Let’s say a person purchased a package of validity 30 days, on 3rd Nov of which start date and end dates were 1 Sep and 4th Nov respectively. Then the person will be able to view and take all the exams included in the package for a period of 30 days from the date of her/his purchase.</li>
+		<li>Choose Exam: From here you can choose the exams you wish to include in your package, from a multi selection drop down.</li>
+		<li>Package Price: Here you can put the price in which you wish to sell your package. In case you wish to keep your package free write the price zero.</li>
+		<li>Ribbon Status: If turned ON, you will see a text box name Ribbon Text. In this you can enter a name to highlight your package. We recommend having a text of maximum 11 characters. For example you have created a package and you wish to highlight it as NEW, Featured etc., then the same can be achieved from this.</li>
+		<img src="assets/tioesimages/ribbon.png" alt=""><br/><br/>
+	</ul>
+	<img src="assets/tioesimages/packages-list.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/packages-add.png" alt=""><br/><br/>	
+
+
+	<h3 id="admin-moudle-center">Center</h3>
+	<p><strong>Center:</strong> This section displays the list of existing centers , which can be activated/deactivated, added, edited or deleted from here. Center can be considered as franchisee of the college or institute. To add a center, follow the hints below:</p>
+	<ul style="margin-left:50px">
+		<li>Name of the institute: It refers to the name of center.</li>
+		<li>Address: Enter your center address here.</li>
+		<li>About Us: Here you can write a few words or paragraph about the center. This about us text would be visible to the student in his/her panel.</li>
+		<li>Country, Zone/state, Phone No.: Enter your center country, zone/state & Phone No.</li>
+		<li>Center Email, Center Username, Center Password: Enter your center’s valid email address, a center username and password. These details would be use by the center to login. An email with login credentials would be send to the center on the above email  address</li>
+	</ul>
+	<img src="assets/tioesimages/center_list.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/center_add.png" alt=""><br/><br/>
+
+
+	<h3 id="admin-moudle-student">Student</h3>
+	<p><strong>Student:</strong> This section displays the list of existing students, which can be activated/deactivated, added, edited or deleted from here.</p>
+	<ul>
+	<li>To add a student, follow the hints below:
+		<ul style="margin-left:50px">
+		<li>You need to choose a category and subcategory to associate a student with. </li>
+		<li>Enter the student name, Surname, Second name(Optional) & Date of birth</li>
+		<li>Choose a institute name (Center Name) to which the student will be enrolled.</li>
+		<li>Country, Zone/state: Enter your student country & zone/state.</li>
+		<li>Email address, Username, Password: Enter your student’s valid email address, a username and password. These details would be use by the student to login. An email with login credentials would be send to the student on the above email address.</li>
+		</ul>
+	</li>
+	<li>Click on View, to view the profile of the student.</li>
+	<li>Click on List of Result to view the list of all Main Exams taken up by the student and view the result of each of the exam. Also, certificate can be seen if the student has passed the exam.</li>
+	</ul>
+	<img src="assets/tioesimages/student_list.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/student_add.png" alt=""><br/><br/>
+
+
+	<h3 id="admin-moudle-notice">Notice</h3>
+	<p><strong>Notice:</strong> This section displays the list of notices which have been created/ added. We can activate/deactivate, add, edit or delete notices from this section.</p>
+	<ul style="margin-left:50px">
+	<li><strong>Notice to student:</strong> when we click on this button a page opens up which shows the list of all the students, which can be selected based on different available criterion. Based on the selection we can send notices to student.</li>
+	<li><strong>Notice to center:</strong> when we click on this button a page opens up which shows the list of all the centers. Based on the selection we can send notices to center.</li>
+	</ul>
+	<img src="assets/tioesimages/admin-notice-list.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/admin-notice-student.png" alt=""><br/><br/>
+	<img src="assets/tioesimages/admin-notice-center.png" alt=""><br/><br/>
+
+	<h3 id="admin-moudle-wallet-refill">Wallet Refill<sup style="color:red;font-weight:bold">NEW!</sup></h3>
+	<p><strong>Wallet Refill:</strong> When clicked on shows three sub sections – Student Wallet Refill, Center Wallet Refill and Wallet Deposit History.</p>
+
+	<p><strong>Student Wallet Refill :</strong> Shows the list of all the existing students when clicked. Here we can add an amount (currency is set by admin) we wish to credit, to any student’s wallet in front of its name and click on the check box. Then click on ‘Add in Wallet’ button. The entered amount is credited to student’s wallet. </p>
+	<ul style="margin-left:50px">
+	<li>This is an offline payment</li>
+	<li>Admin can take payment by any means/mode and can credit the amount to student’s wallet.</li>
+	<li>Balance amount reflects the existing balance in a student’s wallet.</li>
+	<li>If you wish to credit a same amount to the entire student’s wallet, enter the amount in ‘Need to Deposit Amount’ box and select the Check all button. Then click on ‘Add in Wallet’ button to credit the amount.</li>
+	</ul>
+	<img src="assets/tioesimages/admin-student-wallet-riffel.png" alt=""><br/><br/>
+	
+	<p><strong>Center Wallet Refill:</strong> Shows the list of all the existing centers when clicked. Here we can add an amount (currency is set by admin) we wish to credit, to any center’s wallet in front of its name and click on the check box. Then click on ‘Add in Wallet’ button. The entered amount is credited to center’s wallet. </p>
+	<ul style="margin-left:50px">
+	<li>This is an offline payment</li>
+	<li>Admin can take payment by any means/mode and can credit the amount to center’s wallet.</li>
+	<li>Balance amount reflects the existing balance in a center’s wallet.</li>
+	</ul>
+	<img src="assets/tioesimages/admin-center-wallet-riffel.png" alt=""><br/><br/>
+
+	<h3 id="admin-moudle-wallet-deposit-history">Wallet Deposit History<sup style="color:red;font-weight:bold">NEW!</sup></h3>
+	<p><strong>Wallet Deposit History:</strong> This section shows you all the transactions which have been done through Wallet. Table shows the various details which are self explanatory</p>
+	<img src="assets/tioesimages/admin-wallet-history.png" alt=""><br/><br/>
+	
+	<h3 id="admin-moudle-settings">Settings</h3>
+	<p><strong>Settings:</strong> When clicked on shows nine sub sections – General Settings, SEO Settings, Mail Settings, User, Social Icon, Currency, Languages, PayUmoney Setting, PayPal Setting</p>
+	<ul>
+		<li><strong>General Settings: </strong> Lists all the available general settings required to setup your Exam portal
+			<ul style="margin-left:50px">
+				<li>Website URL – Enter the URL of the website/domain on which you will be running this script. This link will be used by images in mail and in questions, PayUmoney and PayPal settings use it for returning after payment is received / cancelled.</li>
+				<li>Organization – Here you can write the name of your Organization/Exam Portal. This name is visible on the top bar of the script. </li>
+				<li>Address – Write the physical address of your company/organization/institute. This would be visible to student and center in their contact info page.</li>
+				<li>Phone No. – Write the Contact number of your organization in this block. Multiple values can be separated by commas. This would be visible to student and center in their contact info page.</li>
+				<li>Site Logo – Here you can upload the logo for your portal (maximum size 200px * 200px). This logo is visible on front end and back end.</li>
+				<li>Copyright – You can write the copyright information here. This is visible on the footer throughout the exam script.</li>
+				<li>Time Zone – Here you have to write your time Zone. It is a mandatory field as it affects the timing of your exams. Always make sure it is set to your current time zone.  In case you need to know your time zone, click on ‘Click here’ (written in red color). This will open a new page from where you can select your choice and copy paste it in the box provided here. Default is ‘Asia/Calcutta’.</li>
+				<li>Certificate Logo – Logo you upload here will be visible on the certificate; generated after a student successfully passes an exam. Maximum size 200px * 200px.</li>
+				<li>Upload Signature on Certificate - Image you upload here will be visible on the SIGNATURE section of certificate; generated after a student successfully passes an exam. Maximum size 200px * 200px.</li>
+				<li>Text for Signature – The text you write here would be visible below the signature image on the certificate.</li>
+				
+			</ul>
+		
+		</li>
+		<li><strong>SEO Settings: </strong> Lists the general SEO settings – Site Title, Site Description, Site Keywords and Google Analytics. </li>
+		<li><strong>Mail Settings: </strong>Enter your SMTP Mail settings here. Various available options are
+			<ul style="margin-left:50px">
+				<li>Host Name (SMTP Server) – Enter the name of your SMTP server/host name in this block. For eg. localhost</li>
+				<li>SMTP Username – Write the Username here provided by your service provider.</li>
+				<li>SMTP Password – Write here the password provided by the service provider.</li>
+				<li>TCP Port – Write your TCP port here.</li>
+				<li>SMTP Secure – Write the encryption accepted by your service provider. For eg. TLS, SSL, etc.</li>
+				<li>From Mail – Write here the Email address here which would be used by the script to send mails.</li>
+				
+			</ul>
+		
+		</li>
+		<li><strong>User : </strong> From here Admin can create multiple users as admin with defined roles/permissions. For Example you need a sub-admin who can access Exam Packages, enter the required details and select ‘Exam Packages’ in the PERMISSIONS drop down. Similarly multiple Sub-admin can be created with defined permissions. <br/>
+		<strong>Please Note: </strong>
+			<ul style="margin-left:50px">
+				<li>If no permission is selected from the drop-down then the new admin will have access to complete admin panel.</li>
+				<li>The new user will have full access (Read, Write and Execute) to the given permissions. For example, if we have given a user, rights for Exam Packages. Then, the new user can add new, view, edit or delete any existing exam package.</li>
+			</ul>
+		</li>
+		<li><strong>Social Icon: </strong> This section lists all the commonly used social icons, which can be linked to your respective social accounts, by editing. If you do not wish to use any of the available icons, you can simply deactivate the one you do not wish to use.</li>
+		<li><strong>Currency: </strong>Here you can view the available currencies. Only one currency is used at a time and can be set as default. The currency set by admin, cannot be changed by center/student. New currency can be added to the script from the ‘Add Currency’ section. </li>
+		<li><strong>Languages: </strong> Here you can view the available languages. Each one admin, center / student can choose their own default language. By default center/student will see their panel in the default language set by admin. New language can be added to the script from the ‘Add Languages’ section.</li>
+		<li><strong>PayUmoney Setting: </strong>Here enter your merchant details as provided by PayUmoney, to receive payments through PayUmoney </li>
+		<li><strong>PayPal Setting: </strong> Enter your PayPal account details here to receive payments through PayPal.</li>
+		
+
+	</ul>	
+	</section>
+
+	<section id="center-moudle">
+	
+	<div class="page-header"><h2>Center Module</h2><hr class="notop"></div>
+	
+	<h3 id="center-moudle-front-end-registration">Center Front End Registration
+ </h3>
+	<ul>
+		<li>Click on ‘Center Registration’ tab on Center Login Page to register as center from the front end.</li>
+		<li>Fill up the form with required details and Click on Signup.</li>
+		<li>As soon as you sign up, a verification mail will be send to the mail id used by you while registering.</li>
+		<li>Click on the link sent in mail to verify your mail id. This mail also contains the log in credentials of the center.</li>
+		<li>You will not be able to log in to the center panel until you verify your email.</li>
+		
+	</ul>
+	<p><img src="assets/tioesimages/center-regestration.png" alt=""></p>
+	
+	<h3 id="center-moudle-dash-board">Dashboard </h3>
+
+	<p id="admin-moudle-dash-board"><strong>Dashboard : </strong> Figure below shows how the center dashboard looks like. It depicts various self explanatory charts and has shortcuts to various features of online examination system. As explained below:</p>
+	<p><img src="assets/tioesimages/center-daskboard.png" alt=""></p>
+	<ul>
+		<li>Category</li>
+		<li>Subject</li>
+		<li>Sub-category</li>
+		<li>Practice Exam</li>
+		<li>Student</li>
+		<li>View Result</li>
+		<li>Languages</li>
+		<li>PayUmoney</li>
+		<li>PayPal</li>
+		<li>Student Wallet Refill</li>
+		<li>Notice to student</li>
+		<li>Notice from Admin</li>		
+	</ul>
+	<h3 id="student-moudle-student-panel-header">Center Panel Header</h3>
+	<ul>
+		<li>This section displays the name of the Organization on the top left bar.</li>
+		<li>Top Right side of the bar displays the panel name in which you are currently logged in. In this Case it is Student Panel.</li>
+		<li>Language tab displays the current default language.</li>
+		<li>Wallet Balance tab displays the current balance amount in your wallet.</li>
+		<li>Account drop down shows the following options – 
+		
+		<ul style="margin-left:50px">
+				<li>10 digit number – This is the account number of the center and is auto generated when the center is registered.</li>
+				<li>Profile – Click on this to view / edit your current profile. Please note that Center’s email id cannot be edited.</li>
+				<li>Change Password – You can use this section in case you wish to change your current password.</li>
+				<li>Wallet History – This section displays the history of transaction to/from your wallet.</li>
+				<li>Logout – Click on it to log out from the panel.</li>
+				
+				
+		</ul>
+		<p><img src="assets/tioesimages/student-popup-log.png" alt=""></p>
+		</li>
+		
+	</ul>
+	<h3 id="center-moudle-category">Category</h3>
+	<p><strong>Category:</strong> This section displays the list of categories, which have been created by admin</p>
+	<p>Category is used when center creates a practice exam and when a student is registered. Center CANNOT do any operation on category. It can just view them.</p>
+
+	<p><img src="assets/tioesimages/center-category.png" alt=""></p>
+
+
+	<h3 id="center-moudle-subject">Subject</h3>
+	<p><strong>Subject:</strong> This section displays the list of subjects, which can be added from here. Center CANNOT do any other operation on subject. We add questions to each subject from here only. Various supported question types are – Comprehensive/Paragraph Questions, Fill in the Blanks, Multi-answer, Audio, Video and Single answer. </p>
+	<ul>
+		<li>Subject added by center would be visible to Admin as well as other centers.</li>
+		<li>Questions added by Center would be visible to admin and it can use them in its Main Exam. These questions would not be visible to other centers when they create their respective practice exams.</li>
+		<li>Comprehensive/Paragraph questions can be of Text/audio/video.
+		<br/><br/>
+		<strong>Example for audio/video</strong><br/><br/>
+		<img src="assets/tioesimages/vodeo upload.png" alt=""><br/><br/>		
+		</li>
+		<li>We can have maximum of 10 questions in a Comprehensive/Paragraph type question. Each question can have maximum of 6 options as answers.
+		<br/><br/>
+		<img src="assets/tioesimages/total question.jpg" alt=""><br/><br/>	
+		
+		</li>
+		<li>Now we can add Hint and Explanation to our questions.
+		<br/><br/>
+		<strong>Example: Hint</strong><br/><br/>
+		<img src="assets/tioesimages/hint.jpg" alt=""><br/><br/>	
+		<strong>Example: Explanation</strong><br/><br/>
+		<img src="assets/tioesimages/explanation.jpg" alt=""><br/><br/>
+		</li>
+		<li>If you do NOT wish to show hint on questions in your exam, leave it as blank. If there is a hint written on a question, it will be visible to the user while taking up the exam.</li>
+		<li>Explanation if added to a question will be visible after the exam is finished and result is shown (if enabled). If showing the result after finishing the exam is disabled, explanation can be seen in history (Student Panel) and also on mail (if enabled).</li>
+		<li>Each question can be defined by difficulty level – Easy, Medium and Hard.
+		<br/><br/>
+		<img src="assets/tioesimages/dificulty-level.jpg" alt=""><br/><br/>
+		
+		
+		</li>
+		<li>Now we can also configure the number of options of answers we need – range allowed is 1-6.
+		<br/><br/>
+		<img src="assets/tioesimages/total option.jpg" alt=""><br/><br/>
+		</li>
+		<li>We can add questions in 2 languages (Hindi and English).</li>
+		<li>Set Marks for each question.
+		<br/><br/>
+		<img src="assets/tioesimages/total question.jpg" alt=""><br/><br/>
+		
+		
+		</li>
+		<li>Set Marks for each question.
+		
+		<br/><br/>
+		<img src="assets/tioesimages/set marks.jpg" alt=""><br/><br/>
+		</li>
+		<li>View Question: The number beside the arrow mark depicts the no of questions that have been added to that subject. Click on it to view all the questions added in a subject. Also, any added question can be edited from here itself.
+		
+		<br/><br/>
+		<img src="assets/tioesimages/view question.png" alt=""><br/><br/>
+		</li>
+
+	</ul>
+
+	<h3 id="center-moudle-sub-category">Sub-Category</h3>
+	<p><strong>Sub-Category:</strong> This section displays the list of sub-categories, have been created by admin.  Sub-category is used when center creates a practice exam and when a student is registered. Center CANNOT do any operation on sub-category. It can just view them.</p>
+	<p><img src="assets/tioesimages/center-sub-category.png" alt=""></p>
+
+
+	<h3 id="center-moudle-practice-exam">Practice Exam</h3>
+	<p><strong>Practice Exam:</strong> This section displays the list of exams created by center for practice purpose. Exams can be added, edited, deleted, and activated/deactivated from here
+	<ul><li>This exam is similar to Main exam in all aspects, with only difference that it can be taken up by the students enrolled at the center, for that particular category, for which center has created the practice exam.
+	
+	</li></ul>	
+	</p>
+	<p><img src="assets/tioesimages/center-pratice-exam-list.png" alt=""></p>
+	<p><img src="assets/tioesimages/center-pratice-exam.png" alt=""></p>
+		
+	<h3 id="center-moudle-student">Student</h3>
+	<p><strong>Student:</strong> This section displays the list of existing students enrolled at a center, which can be activated/deactivated, added, edited or deleted from here. </p>
+	<ul style="margin-left:50px"><li>To add a student, follow the hints below:
+		<ul style="margin-left:50px">
+		<li>You need to choose a category and subcategory to associate a student with. </li>
+		<li>Enter the student name, Surname, Second name(Optional) & Date of birth</li>
+		<li>Choose a institute name (Center Name) to which the student will be enrolled.</li>
+		<li>Country, Zone/state: Enter your student country & zone/state.</li>
+		<li>Email address, Username, Password: Enter your student’s valid email address, a username and password. These details would be use by the student to login. An email with login credentials would be send to the student on the above email address.</li>
+		</ul>
+	</li>
+	<li>Click on View, to view the profile of the student.</li>
+	<li>Click on Main Exam Result to view the list of all Main Exams taken up by the student and view the result of each of the exam. Certificate can also be seen if the student has passed the exam.</li>
+	<li>Click on Practice Exam Result to view the list of all Practice Exams taken up by the student and view the result of each of the exam.</li>
+	</ul>
+	<p><img src="assets/tioesimages/center-student.png" alt=""></p>
+	<p><img src="assets/tioesimages/center-pritice-exam-result-list.png" alt=""></p>
+
+	<h3 id="center-moudle-view-result">View Result</h3>
+	<p><strong>View Result:</strong> This section shows you the result of Main Exam and Practice Exam taken by a student (Category-wise). When clicked, you’ll see two submenus – Main Exam Result and Practice Exam Result.</p>
+	<ul style="margin-left:50px"> 
+		<li>To view the result of a student we should know her/his category.</li>
+		<li>Select the category from the drop down and click on Search Student.</li>
+		<li>Below you’ll find a list of all students enrolled in that chosen category.</li>
+		<li>Display list has a ‘List of Result’ button beside name of each student.</li>
+		<li>Clicking on this button (List of Result), opens the list of all the Main exams take up by the student; in a new tab. Here, you will see a button named ‘View Result’ and ‘Certificate’ against each exam.</li>
+		<li>Certificate tab will be visible only if the student has passed the exam.</li>
+		<li>Clicking on ‘View Result’ will display the complete result of that student, for that particular exam.</li>
+		<li>A Click on ‘Certificate’, generates the pdf certificate online, which can be saved like any pdf available online.</li>
+
+		
+	</ul>
+	<p><img src="assets/tioesimages/center-select-result.png" alt=""></p>
+	<p><img src="assets/tioesimages/center-exam-given-list.png" alt=""></p>
+	<p><img src="assets/tioesimages/center-view-result.png" alt=""></p>
+
+	<h3 id="center-moudle-setting">Settings</h3>
+	<p><strong>Settings:</strong> When clicked shows a sub-setting for Languages.</p>
+	
+
+	<ul style=""> 
+		<li>From here center can choose a default language for her/his panel.</li>
+		<li>Result, either it is Main exam or Practice exam will be visible to the center in the same language which has been chosen as default.</li>
+		<li><strong>Please Note:</strong> Certificate will always be shown in English Language.</li>
+		
+	</ul>
+	<p><img src="assets/tioesimages/center-language-setting.png" alt=""></p>
+
+
+	<h3 id="center-moudle-wallet-refill">Wallet Refill</h3>
+	<p><strong>	Wallet Refill:</strong> This section provides the center capability of recharging her/his wallet via two payment options – PayUmoney and PayPal. Also, Center can recharge a student’s wallet enrolled at her/his center via her/his own wallet.</p>
+	<ul style=""> 
+		<li>Enter the amount with which you wish to recharge your wallet. Click on Deposit Amount.</li>
+		<li>It will confirm you for depositing the amount and then redirect you to the chosen payment gateway.</li>
+		<li>Student Wallet Refill – Shows the list of all the existing students enrolled, when clicked. Here we can add an amount (currency is set by admin) we wish to credit, to any student’s wallet in front of its name and click on the check box. Then click on ‘Add in Wallet’ button. The entered amount is credited to student’s wallet. 
+			<ul style="margin-left:50px"> 
+				<li>This is an offline payment.</li>
+				<li>Center can take payment by any means/mode and can credit the amount to student’s wallet.</li>
+				<li>Balance amount reflects the existing balance in a student’s wallet.</li>
+				<li>If you wish to credit a same amount to all the student’s wallet, enter the amount in ‘Need to Deposit Amount’ box and select the Check all button. Then click on ‘Add in Wallet’ button to credit the amount.</li>				
+			</ul>		
+		</li>		
+	</ul>
+	<p><img src="assets/tioesimages/center-wallet-pa.png" alt=""></p>
+	<p><img src="assets/tioesimages/center-wallet-rup.png" alt=""></p>
+
+
+
+	<h3 id="center-moudle-notice">Notice</h3>
+	<p><strong>Notice:</strong> This section shows two sub-menus – Notice to Student and Notice from Admin.</p>
+	<ul style=""> 
+		<li>Notice to student displays the list of notices which have been created/ added. We can activate/deactivate, add, edit or delete notices from this section.</li>
+		<li>When we click on ‘Notice to Student button’ a page opens up which shows the list of all the students, which can be selected based on different available criterion. Based on the selection we can send notices to student.</li>
+		<li>Notice from Admin: when we click on this sub-menu a page opens up which shows the list of all the notices received from Admin.
+		<ul style="margin-left:50px"> 
+		<li>Each notice can be read and deleted.</li>
+		
+		<li>The date beside Notice Heading is the date on which the notice was sent / posted</li>
+		</ul>
+		
+		</li>
+		
+	</ul>
+<p><img src="assets/tioesimages/center-notice.png" alt=""></p>
+<p><img src="assets/tioesimages/center-noticetostudent.png" alt=""></p>
+<p><img src="assets/tioesimages/center-notic-fromadmin.png" alt=""></p>
+
+
+
+	</section>
+
+	<section id="student-moudle">	
+	<div class="page-header"><h2>Student Module</h2><hr class="notop"></div>
+	
+	<h3 id="student-moudle-front-end-registration">Student Front End Registration </h3>
+	<ul>
+		<li>Click on ‘Student Registration’ tab on Student Login Page to register as student from the front end.</li>
+		<li>Fill up the form with required details and Click on Signup.</li>
+		<li>As soon as you sign up, a verification mail will be send to the mail id used by you while registering.</li>
+		<li>Click on the link sent in mail to verify your mail id. This mail also contains the log in credentials of the student.</li>
+		<li>You will not be able to log in to the student panel until you verify your email.</li>
+		
+	</ul>
+	<p><img src="assets/tioesimages/student-registration.png" alt=""></p>
+
+	
+
+	
+	<h3 id="student-moudle-dash-board">Dashboard </h3>
+
+	<p id="admin-moudle-dash-board"><strong>Dashboard:</strong> Figure below shows how the student dashboard looks like. It depicts self explanatory charts and has shortcuts to various features of online examination system as explained below. </p>
+	<p><img src="assets/tioesimages/student-deshboard.png" alt=""></p>
+
+	<ul style="margin-left:50px">
+		<li><strong>New Notice – </strong>It lists all the new and unread notices received from Admin/Center. Once you read the notice it vanishes from this list.</li>
+		<li><strong>Buy Package – </strong>It lists all those exam packages which have not been purchased by the student. Once a package is purchased it goes off the list.</li>
+	</ul>
+	<ul>
+		<li>Exam Packages</li>
+		<li>Main Exam</li>
+		<li>Main Exam Result</li>
+		<li>Practice Test</li>
+		<li>Practice Test History</li>
+		<li>PayUmoney</li>
+		<li>PayPal</li>
+		<li>Languages</li>
+		<li>Notice</li>
+		<li>Contact Us</li>
+	</ul>
+
+	<h3 id="student-moudle-student-panel-header">Student Panel Header</h3>
+	<ul>
+		<li>This section displays the name of the Organization on the top left bar.</li>
+		<li>Top Right side of the bar displays the panel name in which you are currently logged in. In this Case it is Student Panel.</li>
+		<li>Language tab displays the current default language.</li>
+		<li>Wallet Balance tab displays the current balance amount in your wallet.</li>
+		<li>Account drop down shows the following options – 
+		
+		<ul style="margin-left:50px">
+				<li>10 digit number – This is the account number of the student and is auto generated when the student is registered.</li>
+				<li>Profile – Click on this to view / edit your current profile. Please note that Student’s Date of Birth and Name of Institution cannot be edited.</li>
+				<li>Change Password – You can use this section in case you wish to change your current password.</li>
+				<li>Wallet History – This section displays the history of transaction to/from your wallet.</li>
+				<li>Logout – Click on it to log out from the panel.</li>
+				
+				
+		</ul>
+		<p><img src="assets/tioesimages/student-popup-log.png" alt=""></p>
+		</li>
+		
+	</ul>
+
+
+	<h3 id="student-moudle-exam-packages">Exam Packages </h3>
+	<p><strong>Exam Packages:</strong> This section displays all the exam packages</p>
+		<ul>
+			<li>The packages which have been purchased are shown as already purchased along with their expiry date. </li>
+			<li>The ones which are not purchased have a button for Buy Now.  </li>
+			<li>Each package displays the list of exams that are included in that package. </li>
+			<li>When we hover on an exam it displays the total no. of questions, no. of questions which are hard, medium and of easy type.</li>
+			<li>Any exam either it is free or paid has to be purchased from here, only then it will be shown in your list of exams. </li>
+			<li>The purchase amount is automatically deducted from your wallet once you click on the ‘Sure’ button, if enough amount is available in your wallet. In case your wallet does not have sufficient amount to purchase the exam, you will be asked to recharge the wallet.</li>
+			<li>In case you have purchased two packages which have same exam in it, then the validity which is maximum would be applicable for that exam.</li>
+			
+			
+		</ul>	
+	<p><img src="assets/tioesimages/student-packages.png" alt=""></p>
+	<p><img src="assets/tioesimages/studnt-packages1.png" alt=""></p>
+		
+	<h3 id="student-moudle-main-exam">Main Exam </h3>
+	<p><strong>Main Exam:</strong> Main Exam are the exams created by Admin.This section lists all the exams that have been purchased by you along with their expiry date. You need to click on ‘Take Exam’ to start any exam</p>
+	<ul>
+		<li>Once you click on take exam you’ll have to accept the terms and conditions. This page lists the terms and conditions for exam and the legends for color that would be used in the exam while answering the questions.
+		<ul style="margin-left:50px">
+			<li>Green Color indicates that the question has been answered.</li>
+			<li>Red Color indicates question has not been answered</li>
+			<li>Orange color indicates Question has been answered but marked for review.</li>
+			<li>Blue Color indicates that the question has not been visited.</li>
+			<li>Purple Color indicates that the question has not been answered but has been marked for review.</li>
+			
+		</ul>
+		<p><img src="assets/tioesimages/student-main-exam-list.png" alt=""></p>
+		<p><img src="assets/tioesimages/student-main-exam-t&c.png" alt=""></p>
+		
+		</li>
+		<li>Exam starts in a Pop-Up window. Top right corner displays the timer. In case your window closes than the exam can be started again but the timer resumes from where you had left. Also, note that the answers are not saved. You’ll have to answer the questions again.
+		<p><img src="assets/tioesimages/student-main-exam-start.png" alt=""></p>
+		<p><img src="assets/tioesimages/exam-timer.jpg" alt=""></p>
+		
+
+
+		</li>
+		<li>Right panel displays the Exam info such as Exam Name, Total Questions, Total Marks, Total Duration and Status of Negative Marking. If the negative mark has a checkmark, you’ll see a number beside it which indicates the number of marks which will be deducted if an answer is marked wrong.
+		<p><img src="assets/tioesimages/student-exam-info.jpg" alt=""></p>
+		
+		
+		</li>
+		<li>Below exam info you’ll see the question palette, which displays the color legend as you hover it and all the total questions below it.
+		
+		<p><img src="assets/tioesimages/legend-info.jpg" alt=""></p>
+		
+		
+		
+		</li>
+		<li>You can browse between the questions from this palette.</li>
+		<li>Left panel shows the tabs, each tab has the questions of one subject. Three tabs indicate three subjects.
+		<p><img src="assets/tioesimages/exam-tabs.jpg" alt=""></p>
+		
+		
+		</li>
+		<li>Students can switch between any of the tab while giving the exam. </li>
+		<li>You will see a hint on a question if the admin has entered a hint for that question.
+		
+		<p><img src="assets/tioesimages/hint.png" alt=""></p>
+		
+		</li>
+		<li>Click on Finish button once you’ve have visited the last question and wish to submit your answers.</li>
+		<li>Once you click on finish button you’ll have to confirm if you really wish to end your exam. In case the exam time expires before you click on Finish button, the pop-up to submit the exam comes up. Click on it to submit your answers
+		
+		<p><img src="assets/tioesimages/finish-popup.png" alt=""></p>
+		
+		
+		</li>
+		<li>After the exam is finished, student will be able to view the result ONLY IF the admin has turned ON the setting for same.</li>
+		<li>Student will also receive the mail with the result ONLY IF the admin has turned ON the setting for same.</li>
+		<li>Result will display the questions along with their explanation. Explanation will be visible if the same has been entered by admin while setting up the questions.</li>		
+	</ul>	
+
+	<h3 id="student-moudle-main-exam-result">Main Exam Result</h3>
+	<p><strong>Main Exam Result:</strong> This section displays the result of all the main exams taken up by the student. </p>
+	<p><img src="assets/tioesimages/student-main-test-history.png" alt=""></p>
+	
+	<ul>
+		<li>A click on ‘View Result’ will display the result of that particular exam.
+		<p><img src="assets/tioesimages/student-history-result.png" alt=""></p>	
+		</li>
+		<li>You also have the option to print the result while viewing the result.</li>
+		<li>Certificate button will be seen only if the student has passed that particular exam.
+		<p><img src="assets/tioesimages/student-certificate-admin.jpg" alt=""></p>
+		</li>		
+	</ul>
+
+
+	<h3 id="student-moudle-practice-test">Practice Test</h3>
+	<p><strong>Practice Test:</strong> These are the practice tests created by the center to which student is enrolled. </p>
+	
+	<ul>
+		<li>Only the students enrolled to a center can see their respective practice tests. For example Student A is enrolled at Center 1 and Student B is enrolled at Center 2, Student A can see only the practice test created by Center1 and Student B can see only the practice test created by Center 2.
+		</li>
+		<li>These do not need to be purchased.</li>
+		<li>Certificates are not generated for practice exams.</li>	
+		<li>Rest all functionality is same as the main exam.</li>	
+	</ul>
+
+	<h3 id="student-moudle-practice-test-history">Practice Test History</h3>
+	<p><strong>Practice Test History:</strong> This section displays the results of all the practice exams taken up by the student. </p>
+	
+	<ul>
+		<li>A click on ‘View Result’ will display the result of that particular exam.</li>
+		<li>You also have the option to print the result while viewing the result.</li>
+			
+	</ul>
+
+
+	
+	<h3 id="student-moudle-wallet-refill">Wallet Refill</h3>
+	<p><strong>Wallet Refill:</strong> This section provides the student capability of recharging her/his wallet via two payment options – PayUmoney and PayPal</p>
+	
+	<ul>
+		<li>Enter the amount with which you wish to recharge your wallet. Click on Deposit Amount.</li>
+		<li>It will confirm you for depositing the amount and then redirect you to the chosen payment gateway</li>
+			
+	</ul>
+	<p><img src="assets/tioesimages/payumoney.png" alt=""></p>
+	<p><img src="assets/tioesimages/payumoney confirm.png" alt=""></p>
+
+
+	<h3 id="student-moudle-settings">Settings</h3>
+	<p><strong>Settings:</strong> When clicked shows a sub-setting for Languages</p>
+	
+	<ul>
+		<li>From here student can choose a default language for her/his panel.</li>
+		<li>Exam: either it is Main exam or Practice exam will be visible to the student in the same language which has been chosen as default.</li>
+		<li><strong>Please Note:</strong> Certificate will always be shown in English Language.</li>
+			
+	</ul>
+	<p><img src="assets/tioesimages/student-language.png" alt=""></p>
+
+
+	<h3 id="student-moudle-notice">Notice</h3>
+	<p><strong>Notice:</strong> This section lists all the notices sent to student by Admin and Center.</p>
+	
+	<ul>
+		<li>Each notice can be read and deleted.</li>
+		<li>The date beside Notice Heading is the date on which the notice was sent / posted.</li>
+			
+	</ul>
+	<p><img src="assets/tioesimages/student-notice.png" alt=""></p>
+
+
+
+	<h3 id="student-moudle-contact-us">Contact Us</h3>
+	<p><strong>Contact Us:</strong> From this section student can send message to center / admin.</p>
+	
+	<ul>
+		<li>Contact Info of Admin and Center is displayed here.</li>
+		
+			
+	</ul>
+	<p><img src="assets/tioesimages/student-contactus.png" alt=""></p>
+
+
+	</section>
+	
+	
+	<section id="get-support">
+	
+	<div class="page-header"><h2>Get Support</h2><hr class="notop"></div>
+	<p>If you are unable to find your answer here in our documentation, please send us an email at <a href="mailto:oes@textusintentio.com">oes@textusintentio.com</a> with all the details we need. Please be sure to include your site URL as well.</p>
+	
+	<h3>Our support scope</h3>
+
+	<p>Our support covers trouble using any features, and bug fixes. We don't provide support for customizations or 3rd party extension.</p>
+
+	<h3>Our support time</h3>
+
+	<p>We try our best to monitor the email around the clock, however, this is not always possible due to different time zones. We will try to reply you as fast as we can.</p>
+
+	<p>Our working time is 10.00 AM - 6.30 PM, Monday to Friday (GMT+5:30). So if ask for help in the weekend, you may have to wait a little bit for support and please be patient.</p>
+	</section>
+</div>
+</div>
+</div>
+</body>
+</html>

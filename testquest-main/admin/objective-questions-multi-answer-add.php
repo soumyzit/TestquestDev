@@ -1,0 +1,356 @@
+<?php
+include('include/configure.php');
+if (!in_array("4.2", $explode_permistion)) //100
+{
+	redirect_to("dashboard.php");
+}
+include('login_check.php');
+include('include/meta_tag.php');
+include('include/main-header.php');
+include('include/left-menu.php');
+$languages = get_languages();
+
+$message_success = '';
+$error = '';
+$option_1 = '';
+$option_2 = '';
+$option_3 = '';
+$option_4 = '';
+$option_5 = '';
+$option_6 = '';
+$Answer_1 = '';
+$Answer_2 = '';
+$Answer_3 = '';
+$Answer_4 = '';
+$Answer_5 = '';
+$Answer_6 = '';
+if (isset($_POST['submit']) and $_POST['subjects_id'] != "") {
+	$subjects_id = decrypt_string($_POST['subjects_id']);
+	$total_questions = 1;
+	$answer_type = '102';
+	$question_type = '504';
+
+	$query_insert_question = mysqli_query($con, "INSERT INTO question (subjects_id,difficulty_level, total_questions, answer_type, question_type, total_options, question_status,center_id,create_by,approval) VALUES('" . $subjects_id . "', '" . $_POST['difficulty_level'] . "', '" . $total_questions . "', '" . $answer_type . "','" . $question_type . "', '" . $_POST['total_options'] . "','1',0,0,0)");
+
+	$lastinsert_id = mysqli_insert_id($con);
+
+	for ($i = 0, $n = sizeof($languages); $i < $n; $i++) {
+		$query_question_description = mysqli_query($con, "INSERT INTO question_description (question_id, subjects_id, languages_id, main_question) VALUES('" . $lastinsert_id . "','" . $subjects_id . "','" . $languages[$i]['id'] . "','" . $_POST['question'][$languages[$i]['id']] . "')");
+	}
+
+	for ($i = 0, $n = sizeof($languages); $i < $n; $i++) {
+		for ($o = 1, $p = $_POST['total_options']; $o <= $p; $o++) {
+			if ($o == 1) {
+				$option_11 = 'option_' . $o;
+				$option_1 = isset($_POST[$option_11][$languages[$i]['id']]) ? $_POST[$option_11][$languages[$i]['id']] : false;
+			}
+			if ($o == 2) {
+				$option_22 = 'option_' . $o;
+				$option_2 = isset($_POST[$option_22][$languages[$i]['id']]) ? $_POST[$option_22][$languages[$i]['id']] : false;
+			}
+			if ($o == 3) {
+				$option_33 = 'option_' . $o;
+				$option_3 = isset($_POST[$option_33][$languages[$i]['id']]) ? $_POST[$option_33][$languages[$i]['id']] : false;
+			}
+			if ($o == 4) {
+				$option_44 = 'option_' . $o;
+				$option_4 = isset($_POST[$option_44][$languages[$i]['id']]) ? $_POST[$option_44][$languages[$i]['id']] : false;
+			}
+			if ($o == 5) {
+				$option_55 = 'option_' . $o;
+				$option_5 = isset($_POST[$option_55][$languages[$i]['id']]) ? $_POST[$option_55][$languages[$i]['id']] : false;
+			}
+			if ($o == 6) {
+				$option_66 = 'option_' . $o;
+				$option_6 = isset($_POST[$option_66][$languages[$i]['id']]) ? $_POST[$option_66][$languages[$i]['id']] : false;
+			}
+
+
+			if ($answer_type == '102') {
+				if ($o == 1) {
+
+					$Answer_11 = 'Answer_' . $o;
+					$Answer_1 = isset($_POST[$Answer_11]) ? $_POST[$Answer_11] : false;
+				}
+
+				if ($o == 2) {
+					$Answer_22 = 'Answer_' . $o;
+					$Answer_2 = isset($_POST[$Answer_22]) ? $_POST[$Answer_22] : false;
+				}
+				if ($o == 3) {
+					$Answer_33 = 'Answer_' . $o;
+					$Answer_3 = isset($_POST[$Answer_33]) ? $_POST[$Answer_33] : false;
+				}
+				if ($o == 4) {
+					$Answer_44 = 'Answer_' . $o;
+					$Answer_4 = isset($_POST[$Answer_44]) ? $_POST[$Answer_44] : false;
+				}
+				if ($o == 5) {
+					$Answer_55 = 'Answer_' . $o;
+					$Answer_5 = isset($_POST[$Answer_55]) ? $_POST[$Answer_55] : false;
+				}
+				if ($o == 6) {
+					$Answer_66 = 'Answer_' . $o;
+					$Answer_6 = isset($_POST[$Answer_66]) ? $_POST[$Answer_66] : false;
+				}
+			}
+		}
+		if ($answer_type == '102') {
+			$correct_answer = $Answer_1 . ',' . $Answer_2 . ',' . $Answer_3 . ',' . $Answer_4 . ',' . $Answer_5 . ',' . $Answer_6;
+
+			$query_question_description = mysqli_query($con, "INSERT INTO question_audio_video_paragraph (question_id, subjects_id, languages_id, sub_question_id, sub_question,  hint, explanation, options_1, options_2, options_3, options_4, options_5, options_6, Marks, correct_answer) VALUES('" . $lastinsert_id . "', '" . $subjects_id . "', '" . $languages[$i]['id'] . "','0','', '" . $_POST['hint'][$languages[$i]['id']] . "', '" . $_POST['explanation'][$languages[$i]['id']] . "',	'" . $option_1 . "', '" . $option_2 . "', '" . $option_3 . "', '" . $option_4 . "', '" . $option_5 . "', '" . $option_6 . "', '" . $_POST['marks'] . "','" . $correct_answer . "')");
+		}
+	}
+
+	if ($query_question_description) {
+		$message_success .= constant('TI_QUESTION_ADD_MESSAGE');
+	} else {
+		$error .=  constant('TI_QUESTION_ADD_MYSQL_ERROR');
+	}
+}
+if (!empty($_GET['sid'])) {
+	$subjects_id = decrypt_string($_GET['sid']);
+}
+
+
+?>
+
+<script language="javascript" type="text/javascript">
+	function getXMLHTTP() {
+		var xmlhttp = false;
+		try {
+			xmlhttp = new XMLHttpRequest();
+		} catch (e) {
+			try {
+				xmlhttp = new ActiveXObject("Microsoft.XMLHTTP");
+			} catch (e) {
+				try {
+					xmlhttp = new ActiveXObject("Msxml2.XMLHTTP");
+				} catch (e1) {
+					xmlhttp = false;
+				}
+			}
+		}
+
+		return xmlhttp;
+	}
+
+
+	function getsubject(total_options) {
+		var strURL = "objective-question-multi-total-options.php?total_options=" + total_options;
+		var req = getXMLHTTP();
+
+		if (req) {
+
+			req.onreadystatechange = function() {
+				if (req.readyState == 4) {
+					// only if "OK"
+					if (req.status == 200) {
+						document.getElementById('totaloptiondiv').innerHTML = req.responseText;
+						<?php
+						for ($q = 1, $m = 7; $q < $m; $q++) {
+							for ($t = 0, $d = sizeof($languages); $t < $d; $t++) {
+						?>
+								CKEDITOR.replace("option_<?php echo $q; ?>[<?php echo $languages[$t]['id']; ?>]");
+								CKEDITOR.config.allowedContent = true;
+
+						<?php
+							}
+						} ?>
+
+					} else {
+						alert("There was a problem while using XMLHTTP:\n" + req.statusText);
+					}
+				}
+			}
+
+			req.open("GET", strURL, true);
+			req.send(null);
+		}
+
+	}
+</script>
+<div class="main-content">
+	<div class="container-fluid">
+		<div class="row-fluid">
+			<div class="area-top clearfix">
+				<div class="pull-left header">
+					<h3 class="title"> <i class="icon-question-sign"></i><?php echo constant('TI_MAIN_HEADING_VIEWQUESTION'); ?> </h3>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container-fluid padded">
+		<div class="box">
+			<div class="box-header">
+				<ul class="nav nav-tabs nav-tabs-left">
+					<li class="active">
+						<a href="#add" data-toggle="tab"><i class="icon-plus"></i><?php echo constant('TI_SUB_HEADING3_VIEWQUESTION') . constant('TI_SUB_HEADING3_VIEWQUESTION_TYPE_3'); ?></a>
+					</li>
+
+				</ul>
+				<div style="float:right;margin-top:3px;margin-right:3px"><a href="objective-questions.php" class="btn btn-black" /><?php echo constant('TI_BUTTON_BACK'); ?> </a></div>
+			</div>
+			<div class="box-content padded">
+				<div class="tab-content">
+
+					<div class="tab-pane active" id="add" style="padding: 5px">
+						<?php include("message.php"); ?>
+						<form action="<?php $PHP_SELF ?>" method="post" accept-charset="utf-8" class="form-horizontal validatable" target="_top" enctype="multipart/form-data">
+							<div class="padded">
+								<div class="control-group">
+									<label class="control-label"></label>
+									<div class="controls">
+										<div class="box closable-chat-box">
+											<div class="box-content padded"></div>
+										</div>
+									</div>
+								</div>
+								<div class="control-group">
+									<label class="control-label"><?php echo constant('TI_LABEL_VIEWQUESTION_QUESTIONS'); ?></label>
+									<div class="controls">
+										<?php
+										for ($i = 0, $n = sizeof($languages); $i < $n; $i++) {
+
+										?>
+											<div class="box closable-chat-box">
+												<div class="box-content">
+													<img src="include/languages/<?php echo $languages[$i]['directory']; ?>/images/<?php echo $languages[$i]['image'] ?>" title="<?php echo $languages[$i]['name'] ?>"><br /><br />
+													<div class="chat-message-box">
+
+														<textarea name="question[<?php echo $languages[$i]['id']; ?>]" class="validate[required]" rows="5" placeholder="<?php echo constant('TI_PLACEHOLDER_VIEWQUESTION_WRITE_QUESTION'); ?>"></textarea>
+														<script>
+															CKEDITOR.replace("question[<?php echo $languages[$i]['id']; ?>]");
+															CKEDITOR.config.allowedContent = true;
+														</script>
+
+
+													</div>
+
+												</div>
+											</div>
+
+										<?php
+										}
+										?>
+									</div>
+								</div>
+							</div>
+
+							<div class="padded">
+								<div class="control-group">
+									<label class="control-label"><?php echo constant('TI_LABEL_VIEWQUESTION_TOTAL_OPTIONS'); ?></label>
+									<div class="controls">
+										<select name="total_options" onChange="getsubject(this.value)">
+											<option value=""><?php echo constant('TI_DROPDOWN_VIEWQUESTION_TOTAL_OPTIONS'); ?></option>
+											<option value="1">1</option>
+											<option value="2">2</option>
+											<option value="3">3</option>
+											<option value="4">4</option>
+											<option value="5">5</option>
+											<option value="6">6</option>
+										</select>
+									</div>
+								</div>
+							</div>
+							<div class="padded">
+								<div id="totaloptiondiv"></div>
+							</div>
+
+							<div class="padded">
+								<div class="control-group">
+									<label class="control-label"><?php echo constant('TI_LABEL_VIEWQUESTION_SET_MARKS'); ?></label>
+									<div class="controls">
+										<input type="text" class="validate[required,custom[integer]]" name="marks" maxlength="2" placeholder="<?php echo constant('TI_PLACEHOLDER_VIEWQUESTION_SETMARKS'); ?>" />
+									</div>
+								</div>
+							</div>
+							<div class="padded">
+								<div class="control-group">
+									<label class="control-label"><?php echo constant('TI_LABEL_VIEWQUESTION_DIFFICULTY_LEVEL'); ?></label>
+									<div class="controls">
+										<select name="difficulty_level">
+											<option value="Easy"><?php echo constant('TI_QUESTION_DIFFICULTY_LAVEL_EASY'); ?></option>
+											<option value="Medium"><?php echo constant('TI_QUESTION_DIFFICULTY_LAVEL_MEDIUM'); ?></option>
+											<option value="Hard"><?php echo constant('TI_QUESTION_DIFFICULTY_LAVEL_HARD'); ?></option>
+										</select>
+									</div>
+								</div>
+							</div>
+
+							<div class="padded">
+								<div class="control-group">
+									<label class="control-label"><?php echo constant('TI_LABEL_VIEWQUESTION_HINT'); ?></label>
+									<div class="controls">
+										<?php
+										for ($i = 0, $n = sizeof($languages); $i < $n; $i++) {
+
+										?>
+
+											<div class="box closable-chat-box">
+												<div class="box-content">
+													<span style="font-weight:500;"><?php echo constant('TI_PLACEHOLDER_VIEWQUESTION_HINT'); ?><i class="icon-long-arrow-right"></i><?php echo $languages[$i]['name'] ?><span>&nbsp;<img src="include/languages/<?php echo $languages[$i]['directory']; ?>/images/<?php echo $languages[$i]['image'] ?>" title="<?php echo $languages[$i]['name'] ?>"><br /><br />
+															<div class="chat-message-box">
+																<textarea name="hint[<?php echo $languages[$i]['id']; ?>]" class="validate[required]" rows="5" placeholder="<?php echo constant('TI_PLACEHOLDER_VIEWQUESTION_HINT'); ?>"></textarea>
+																<script>
+																	CKEDITOR.replace("hint[<?php echo $languages[$i]['id']; ?>]");
+																	CKEDITOR.config.allowedContent = true;
+																</script>
+															</div>
+												</div>
+											</div>
+										<?php
+										}
+										?>
+									</div>
+								</div>
+							</div>
+
+							<div class="padded">
+								<div class="control-group">
+									<label class="control-label"><?php echo constant('TI_LABEL_VIEWQUESTION_EXPLANATION'); ?></label>
+									<div class="controls">
+										<?php
+										for ($i = 0, $n = sizeof($languages); $i < $n; $i++) {
+
+										?>
+
+											<div class="box closable-chat-box">
+												<div class="box-content">
+													<span style="font-weight:500;"><?php echo constant('TI_PLACEHOLDER_VIEWQUESTION_EXPLANATION'); ?><i class="icon-long-arrow-right"></i><?php echo $languages[$i]['name'] ?><span>&nbsp;<img src="include/languages/<?php echo $languages[$i]['directory']; ?>/images/<?php echo $languages[$i]['image'] ?>" title="<?php echo $languages[$i]['name'] ?>"><br /><br />
+															<div class="chat-message-box">
+																<textarea name="explanation[<?php echo $languages[$i]['id']; ?>]" class="validate[required]" rows="5" placeholder="<?php echo constant('TI_PLACEHOLDER_VIEWQUESTION_EXPLANATION'); ?>"></textarea>
+																<script>
+																	CKEDITOR.replace("explanation[<?php echo $languages[$i]['id']; ?>]");
+																	CKEDITOR.config.allowedContent = true;
+																</script>
+
+															</div>
+												</div>
+											</div>
+										<?php
+										}
+										?>
+									</div>
+								</div>
+							</div>
+							<div class="form-actions">
+								<button type="submit" class="btn btn-gray"><?php echo constant('TI_BUTTON_VIEWQUESTION_ADD_QUESTION'); ?></button>
+								<input type="hidden" value="Add Question" name="submit">
+								<input type="hidden" value="<?php echo $_REQUEST['sid']; ?>" name="subjects_id">
+							</div>
+						</form>
+					</div>
+				</div>
+
+
+			</div>
+		</div>
+	</div>
+</div>
+<?php include("copyright.php"); ?>
+</div>
+</div>
+</body>
+
+</html>

@@ -1,0 +1,293 @@
+/* h2 {
+  line-height: 1;
+  font-family: "Roboto", sans-serif;
+  color: #78808a;
+  font-size: 24px;
+}
+a {
+  outline: none;
+  -webkit-transition: all 0.2s ease;
+  -moz-transition: all 0.2s ease;
+  -ms-transition: all 0.2s ease;
+  -o-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  color: #78808a;
+}
+a:active {
+  background-color: transparent;
+}
+a:hover {
+  color: #78808a;
+}
+
+ul {margin:20px auto;}
+li {
+    display: inline;
+	border:solid 0px #000;
+	
+	margin:auto;
+
+
+}
+
+section.student {
+  background: url('../images/home/student.png') no-repeat 50% 50%;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+
+}
+section.student:hover {
+  background: url('../images/home/student-hover.png') no-repeat 50% 50%;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+
+}
+
+section.admin {
+  background: url('../images/home/admin.png') no-repeat 50% 50%;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+ 
+}
+section.admin:hover {
+  background: url('../images/home/admin-hover.png') no-repeat 50% 50%;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+ 
+}
+section.faculty {
+  background: url('../images/home/faculty.png') no-repeat 50% 50%;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+ 
+}
+section.faculty:hover {
+  background: url('../images/home/faculty-hover.png') no-repeat 50% 50%;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+ 
+}
+section.center {
+  background: url('../images/home/center.png') no-repeat 50% 50%;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+ 
+}
+section.center:hover{
+  background: url('../images/home/center-hover.png') no-repeat 50% 50%;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+ 
+}
+section {
+  width: 270px;
+  height: 270px;
+  background-color: white;
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  margin:0 0 5px 0;
+}
+section:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100%;
+ /* background-color: rgba(95, 170, 163, 0.4);
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -ms-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;*/
+/*bottom: -225px;*/
+/* bottom: 318px; */
+/* } */
+/* section:hover:before {
+  bottom: 0;
+}
+section a {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: block;
+}
+section .text {
+  z-index: 10;
+  width: 100%;
+  display: block;
+  bottom: 36px;
+  position: absolute;
+  left: 0;
+  text-align: center;
+}
+section .text img {
+  margin-bottom: 20px;
+} */
+
+/* Swiper HERO SLider Styles.................. */
+.hero-slider {
+  width: 100%;
+  height: 80vh;
+  max-height: 800px;
+}
+
+.hero-slider .swiper-slide {
+  position: relative;
+  color: white;
+  padding: 0 10%;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-slider .slide-content {
+  max-width: 600px;
+  z-index: 2;
+}
+
+.hero-slider .slide-content h1 {
+  font-size: 4rem;
+  color: #fff;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.hero-slider .slide-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.hero-slider .cta-button {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: var(--tq-blue);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 2px solid var(--tq-blue);
+}
+
+.hero-slider .cta-button:hover {
+  background-color: transparent;
+  transform: translateY(-3px);
+}
+
+.hero-slider .slide-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(27, 38, 59, 0.8) 0%,
+    rgba(27, 38, 59, 0.5) 100%
+  );
+}
+
+/* Navigation buttons */
+.hero-slider .swiper-button-next,
+.hero-slider .swiper-button-prev {
+  color: white !important;
+  background: rgba(255, 255, 255, 0.2);
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50%;
+  backdrop-filter: blur(5px);
+}
+
+.hero-slider .swiper-button-next:after,
+.hero-slider .swiper-button-prev:after {
+  font-size: 1.5rem !important;
+  font-weight: bold;
+}
+
+/* Pagination */
+.hero-slider .swiper-pagination-bullet {
+  background: white !important;
+  opacity: 0.7 !important;
+  width: 12px !important;
+  height: 12px !important;
+}
+
+.hero-slider .swiper-pagination-bullet-active {
+  background: var(--accent) !important;
+  opacity: 1 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-slider .slide-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-slider .slide-content p {
+    font-size: 1rem;
+  }
+
+  .hero-slider .swiper-slide {
+    padding: 0 8%;
+  }
+}
+
+/* Whatsapp chat plugin css */
+.whatsapp_chat_support {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+}
+.whatsapp_chat_support .wcs_button_label {
+  color: #fff;
+}
+.wcs_button {
+  /* background: #25D366; */
+  /* color: white; */
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); */
+}
+.wcs_popup {
+  display: none;
+  position: absolute;
+  bottom: 80px;
+  right: 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  width: 300px;
+  padding: 15px;
+}
+.wcs-show .wcs_popup {
+  display: block;
+}
